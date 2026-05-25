@@ -1,0 +1,6 @@
+interface:
+  display_name: "知识漫画创作器"
+  short_description: "把飞书内容转成多页原创知识漫画"
+  default_prompt: "Use $knowledge-comic-creator to turn a Lark document or pasted article into a multi-page knowledge comic."
+policy:
+  allow_implicit_invocation: true
